@@ -1,3 +1,5 @@
+> 📌 **이 레포는?** 졸업 프로젝트용으로 만든 차트 생성기(JSON 로그 → 차트). 지금은 쓰지 않으며, Vercel 배포(json-to-chart.vercel.app)만 남아 있다.
+
 # Getting Started with Create React App
 
 This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
