@@ -1,4 +1,4 @@
-import { ChangeEvent, useState } from "react";
+import { type ChangeEvent, useState } from "react";
 import { Line } from "react-chartjs-2";
 import {
   CategoryScale,
@@ -85,7 +85,7 @@ const LogViewer = () => {
   };
 
   const lossData = {
-    labels: Array.from({ length: loss.length }, (v, i) => i),
+    labels: Array.from({ length: loss.length }, (_, i) => i),
     datasets: [
       {
         label: "Loss",
@@ -97,7 +97,7 @@ const LogViewer = () => {
   };
 
   const lrData = {
-    labels: Array.from({ length: lr.length }, (v, i) => i),
+    labels: Array.from({ length: lr.length }, (_, i) => i),
     datasets: [
       {
         label: "Lr",
@@ -109,7 +109,7 @@ const LogViewer = () => {
   };
 
   const rewardsData = {
-    labels: Array.from({ length: rewards.length }, (v, i) => i),
+    labels: Array.from({ length: rewards.length }, (_, i) => i),
     datasets: [
       {
         label: "Rewards",
@@ -121,7 +121,7 @@ const LogViewer = () => {
   };
 
   const actionData = {
-    labels: Array.from({ length: buyActions.length }, (v, i) => i),
+    labels: Array.from({ length: buyActions.length }, (_, i) => i),
     datasets: [
       {
         label: "Buy",

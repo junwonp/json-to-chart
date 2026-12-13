@@ -1,6 +1,6 @@
 import { Button, styled } from "@mui/material";
 import { CloudUpload as CloudUploadIcon } from "@mui/icons-material";
-import { ChangeEventHandler, ReactNode } from "react";
+import type { ChangeEventHandler, ReactNode } from "react";
 
 const VisuallyHiddenInput = styled("input")({
   clip: "rect(0 0 0 0)",
