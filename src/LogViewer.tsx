@@ -157,7 +157,7 @@ const LogViewer = () => {
     <>
       <FileInputButton onChange={handleFile}>Upload</FileInputButton>
       <Grid container spacing={2}>
-        <Grid item xs={12} md={6}>
+        <Grid size={{ xs: 12, md: 6 }}>
           <Line
             options={{
               ...options,
@@ -174,16 +174,16 @@ const LogViewer = () => {
             data={lossData}
           />
         </Grid>
-        <Grid item xs={12} md={6}>
+        <Grid size={{ xs: 12, md: 6 }}>
           <Line options={options} data={lrData} />
         </Grid>
-        <Grid item xs={12} md={6}>
+        <Grid size={{ xs: 12, md: 6 }}>
           <Line options={options} data={rewardsData} />
         </Grid>
-        <Grid item xs={12} md={6}>
+        <Grid size={{ xs: 12, md: 6 }}>
           <Line options={options} data={actionData} />
         </Grid>
-        <Grid item xs={12}>
+        <Grid size={12}>
           <JsonViewer data={data ?? {}} />
         </Grid>
       </Grid>
